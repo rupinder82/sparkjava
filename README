@@ -1,0 +1,2 @@
+This project is to create a java spark demo that takes in a csv and collocates the outpout and writes it onto the parquet.
+
